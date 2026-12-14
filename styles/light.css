@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
   Специально для светлой темы при наличии класса.
   Здесь окажутся стили, которые нужно переопределить принудительно,
@@ -13,4 +14,45 @@
 
 .theme-light .page {
   /* Вам также нужно будет написать ряд подобных селекторов */
+=======
+
+:root.theme-light {
+  color-scheme: light;
+
+  --background: #fff1f7;
+  --accent: #ff8dcb;
+  --border: #353430;
+  --heading: #ffc2e6;
+  --section-heading: #353430;
+  --text-heading: #353430;
+  --text: #353430;
+  --shadow: #ff0070;
+
+  --cover-image: url('../images/cover-image-light.png');
+}
+
+.theme-light .header__rec {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root.theme-auto {
+    color-scheme: light;
+
+    --background: #fff1f7;
+    --accent: #ff8dcb;
+    --border: #353430;
+    --heading: #ffc2e6;
+    --section-heading: #353430;
+    --text-heading: #353430;
+    --text: #353430;
+    --shadow: #ff0070;
+
+    --cover-image: url('../images/cover-image-light.png');
+  }
+
+  .theme-auto .header__rec {
+    display: none;
+  }
+>>>>>>> cd7ddd2 (Update project)
 }

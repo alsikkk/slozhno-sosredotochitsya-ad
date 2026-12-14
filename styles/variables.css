@@ -1,4 +1,26 @@
+<<<<<<< HEAD
 /*
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+=======
+
+:root {
+  color-scheme: dark light;
+
+  --background: #000028;
+  --accent: #ff0070;
+  --border: #ff0070;
+  --heading: #db00ff;
+  --section-heading: #ff0070;
+  --text-heading: #000028;
+  --text: #f1b2ce;
+  --shadow: #ff0070;
+
+  --cover-image: url('../images/cover-image-dark.png');
+
+  --font-main: 'IBM Plex Mono', monospace;
+  --font-size: 18px;
+  --line-height: 1.3;
+}
+>>>>>>> cd7ddd2 (Update project)

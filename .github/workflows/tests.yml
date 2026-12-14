@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
+<<<<<<< HEAD
         uses: actions/checkout@v4
       - name: Check if the repository is private
         run: exit 1
@@ -30,5 +31,13 @@ jobs:
           echo "SourceCraft action commit: $(git -C "$target" rev-parse HEAD)"
       - name: Tests
         uses: ./.github/actions/test-project-action
+=======
+        uses: actions/checkout@v3
+      - name: Check if the repository is private
+        run: exit 1
+        if: ${{github.event.repository.private}}
+      - name: Tests
+        uses: Yandex-Practicum/test-project-action@v1
+>>>>>>> cd7ddd2 (Update project)
         with:
           project: 'slozhno-sosredotochitsya-ad'

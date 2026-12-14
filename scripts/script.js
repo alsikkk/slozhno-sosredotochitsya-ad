@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 (function initTheme() {
   const theme = localStorage.getItem('theme');
   if (theme) {
@@ -50,3 +51,67 @@ function setActiveButton(buttonsArray, theme) {
     autoButton.setAttribute('disabled', true);
   }
 }
+=======
+
+const root = document.documentElement;
+const storageKey = 'theme';
+
+function applyTheme(theme) {
+  root.className = `theme-${theme}`;
+  localStorage.setItem(storageKey, theme);
+}
+
+function markSelectedButton(buttons, theme) {
+  buttons.forEach((button) => {
+    const isSelected = button.classList.contains(
+      `header__theme-menu-button_type_${theme}`
+    );
+
+    button.classList.toggle(
+      'header__theme-menu-button_active',
+      isSelected
+    );
+
+    button.disabled = isSelected;
+  });
+}
+
+function getButtonTheme(button) {
+  const themeClass = [...button.classList].find((className) =>
+    className.includes('_type_')
+  );
+
+  return themeClass?.split('_type_')[1];
+}
+
+const savedTheme = localStorage.getItem(storageKey);
+
+if (savedTheme) {
+  applyTheme(savedTheme);
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const buttons = Array.from(
+    document.querySelectorAll('.header__theme-menu-button')
+  );
+
+  const activeTheme = [...root.classList]
+    .find((className) => className.startsWith('theme-'))
+    ?.slice(6);
+
+  markSelectedButton(buttons, activeTheme || 'auto');
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const theme = getButtonTheme(button);
+
+      if (!theme) {
+        return;
+      }
+
+      applyTheme(theme);
+      markSelectedButton(buttons, theme);
+    });
+  });
+});
+>>>>>>> cd7ddd2 (Update project)

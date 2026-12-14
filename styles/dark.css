@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /*
   Специально для тёмной темы при наличии класса,
   здесь окажутся стили, которые нужно переопределить принудительно,
@@ -13,4 +14,20 @@
 
 .theme-dark .page {
   /* Вам также нужно будет написать ряд подобных селекторов */
+=======
+
+:root.theme-dark {
+  color-scheme: dark;
+
+  --background: #000028;
+  --accent: #ff0070;
+  --border: #ff0070;
+  --heading: #db00ff;
+  --section-heading: #ff0070;
+  --text-heading: #000028;
+  --text: #f1b2ce;
+  --shadow: #ff0070;
+
+  --cover-image: url('../images/cover-image-dark.png');
+>>>>>>> cd7ddd2 (Update project)
 }

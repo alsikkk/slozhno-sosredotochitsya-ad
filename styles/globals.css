@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 /* Глобальные стили для проекта, их можно дополнять и менять по желанию */
+=======
+>>>>>>> cd7ddd2 (Update project)
 
 *,
 *::before,
@@ -6,10 +9,22 @@
   box-sizing: border-box;
 }
 
+<<<<<<< HEAD
 body {
   min-inline-size: 375px;
   max-inline-size: 1440px;
   margin: 0 auto;
+=======
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  max-width: 1440px;
+  margin-inline: auto;
+>>>>>>> cd7ddd2 (Update project)
 }
 
 h1,
@@ -22,21 +37,49 @@ p {
   margin: 0;
 }
 
+<<<<<<< HEAD
 ul {
   margin: 0;
   padding: 0;
+=======
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+>>>>>>> cd7ddd2 (Update project)
   list-style: none;
 }
 
 picture {
+<<<<<<< HEAD
   margin: 0;
   padding: 0;
+=======
+  display: block;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+>>>>>>> cd7ddd2 (Update project)
 }
 
 button,
 a {
+<<<<<<< HEAD
   color: currentColor;
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
+=======
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+>>>>>>> cd7ddd2 (Update project)
 }
